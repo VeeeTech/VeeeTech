@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace">
+<defs>
+<linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00f5d4"/><stop offset=".55" stop-color="#9b5de5"/><stop offset="1" stop-color="#f15bb5"/></linearGradient>
+<radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#0d1117" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".85"/></radialGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#00f5d4" stroke-opacity=".07"/></pattern>
+<filter id="glow" x="-10%" y="-30%" width="120%" height="160%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="r"><rect width="1000" height="300" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#r)">
+<rect width="1000" height="300" fill="#0d1117"/>
+<rect width="1000" height="300" fill="url(#grid)">
+ <animateTransform attributeName="transform" type="translate" from="0 0" to="0 28" dur="3s" repeatCount="indefinite"/>
+</rect>
+<text x="12" y="0" font-size="11" fill="#00f5d4" opacity=".18" writing-mode="tb" letter-spacing="4">0011001100111000<animate attributeName="y" values="-200;320" dur="11.2s" begin="-5.9s" repeatCount="indefinite"/></text>
+<text x="50" y="0" font-size="11" fill="#00f5d4" opacity=".18" writing-mode="tb" letter-spacing="4">0000101111110100<animate attributeName="y" values="-200;320" dur="6.8s" begin="-1.5s" repeatCount="indefinite"/></text>
+<text x="89" y="0" font-size="11" fill="#00f5d4" opacity=".18" writing-mode="tb" letter-spacing="4">1111110101010011<animate attributeName="y" values="-200;320" dur="6.7s" begin="-3.3s" repeatCount="indefinite"/></text>
+<text x="128" y="0" font-size="11" fill="#00f5d4" opacity=".18" writing-mode="tb" letter-spacing="4">1010100111000111<animate attributeName="y" values="-200;320" dur="9.0s" begin="-9.0s" repeatCount="indefinite"/></text>
+<text x="166" y="0" font-size="11" fill="#00f5d4" opacity=".18" writing-mode="tb" letter-spacing="4">1000001110011101<animate attributeName="y" values="-200;320" dur="8.3s" begin="-7.2s" repeatCount="indefinite"/></text>
+<text x="204" y="0" font-size="11" fill="#00f5d4" opacity=".18" writing-mode="tb" letter-spacing="4">1011011111011010<animate attributeName="y" values="-200;320" dur="6.4s" begin="-4.0s" repeatCount="indefinite"/></text>
+<text x="782" y="0" font-size="11" fill="#00f5d4" opacity=".18" writing-mode="tb" letter-spacing="4">1111100011111010<animate attributeName="y" values="-200;320" dur="7.9s" begin="-2.9s" repeatCount="indefinite"/></text>
+<text x="820" y="0" font-size="11" fill="#00f5d4" opacity=".18" writing-mode="tb" letter-spacing="4">1110001010101001<animate attributeName="y" values="-200;320" dur="11.7s" begin="-7.9s" repeatCount="indefinite"/></text>
+<text x="859" y="0" font-size="11" fill="#00f5d4" opacity=".18" writing-mode="tb" letter-spacing="4">0100101100001011<animate attributeName="y" values="-200;320" dur="10.8s" begin="-7.0s" repeatCount="indefinite"/></text>
+<text x="898" y="0" font-size="11" fill="#00f5d4" opacity=".18" writing-mode="tb" letter-spacing="4">1011111111101000<animate attributeName="y" values="-200;320" dur="8.9s" begin="-7.4s" repeatCount="indefinite"/></text>
+<text x="936" y="0" font-size="11" fill="#00f5d4" opacity=".18" writing-mode="tb" letter-spacing="4">1001110010000010<animate attributeName="y" values="-200;320" dur="6.1s" begin="-4.5s" repeatCount="indefinite"/></text>
+<text x="974" y="0" font-size="11" fill="#00f5d4" opacity=".18" writing-mode="tb" letter-spacing="4">0100100101101000<animate attributeName="y" values="-200;320" dur="9.2s" begin="-7.5s" repeatCount="indefinite"/></text>
+<path d="M0 60 H120 L150 90 H260" fill="none" stroke="url(#neon)" stroke-width="1.6" opacity=".55"/>
+<circle r="3.2" fill="#00f5d4" filter="url(#glow)"><animateMotion path="M0 60 H120 L150 90 H260" dur="2.6s" repeatCount="indefinite"/></circle>
+<path d="M0 240 H90 L120 210 H230" fill="none" stroke="url(#neon)" stroke-width="1.6" opacity=".55"/>
+<circle r="3.2" fill="#00f5d4" filter="url(#glow)"><animateMotion path="M0 240 H90 L120 210 H230" dur="3.0s" repeatCount="indefinite"/></circle>
+<path d="M1000 70 H880 L850 100 H740" fill="none" stroke="url(#neon)" stroke-width="1.6" opacity=".55"/>
+<circle r="3.2" fill="#00f5d4" filter="url(#glow)"><animateMotion path="M1000 70 H880 L850 100 H740" dur="3.4000000000000004s" repeatCount="indefinite"/></circle>
+<path d="M1000 230 H900 L870 200 H770" fill="none" stroke="url(#neon)" stroke-width="1.6" opacity=".55"/>
+<circle r="3.2" fill="#00f5d4" filter="url(#glow)"><animateMotion path="M1000 230 H900 L870 200 H770" dur="3.8000000000000003s" repeatCount="indefinite"/></circle>
+<circle cx="260" cy="90" r="4.5" fill="#0d1117" stroke="#00f5d4" stroke-width="1.6"/>
+<circle cx="230" cy="210" r="4.5" fill="#0d1117" stroke="#00f5d4" stroke-width="1.6"/>
+<circle cx="740" cy="100" r="4.5" fill="#0d1117" stroke="#00f5d4" stroke-width="1.6"/>
+<circle cx="770" cy="200" r="4.5" fill="#0d1117" stroke="#00f5d4" stroke-width="1.6"/>
+<g opacity=".7"><polygon points="156.0,150.0 133.0,189.8 87.0,189.8 64.0,150.0 87.0,110.2 133.0,110.2" fill="none" stroke="url(#neon)" stroke-width="1.5" stroke-dasharray="14 8"><animateTransform attributeName="transform" type="rotate" from="0 110 150" to="360 110 150" dur="18s" repeatCount="indefinite"/></polygon><circle cx="110" cy="150" r="30" fill="none" stroke="#00f5d4" stroke-opacity=".35" stroke-dasharray="2 5"><animateTransform attributeName="transform" type="rotate" from="0 110 150" to="-360 110 150" dur="9.0s" repeatCount="indefinite"/></circle><circle cx="110" cy="150" r="5" fill="#00f5d4" filter="url(#glow)"><animate attributeName="r" values="4;7;4" dur="2s" repeatCount="indefinite"/></circle></g>
+<g opacity=".7"><polygon points="936.0,150.0 913.0,189.8 867.0,189.8 844.0,150.0 867.0,110.2 913.0,110.2" fill="none" stroke="url(#neon)" stroke-width="1.5" stroke-dasharray="14 8"><animateTransform attributeName="transform" type="rotate" from="0 890 150" to="-360 890 150" dur="22s" repeatCount="indefinite"/></polygon><circle cx="890" cy="150" r="30" fill="none" stroke="#00f5d4" stroke-opacity=".35" stroke-dasharray="2 5"><animateTransform attributeName="transform" type="rotate" from="0 890 150" to="360 890 150" dur="11.0s" repeatCount="indefinite"/></circle><circle cx="890" cy="150" r="5" fill="#00f5d4" filter="url(#glow)"><animate attributeName="r" values="4;7;4" dur="2s" repeatCount="indefinite"/></circle></g>
+<text x="497.0" y="148" text-anchor="middle" font-size="78" font-weight="800" fill="#f15bb5" opacity=".55">VeeeTech<animate attributeName="x" values="497.0;497.0;493.0;500.0;497.0;497.0" keyTimes="0;.86;.88;.9;.92;1" dur="4s" repeatCount="indefinite"/></text>
+<text x="503.0" y="148" text-anchor="middle" font-size="78" font-weight="800" fill="#00bbf9" opacity=".55">VeeeTech<animate attributeName="x" values="503.0;503.0;507.0;500.0;503.0;503.0" keyTimes="0;.86;.88;.9;.92;1" dur="4s" repeatCount="indefinite"/></text>
+<text x="500.0" y="148" text-anchor="middle" font-size="78" font-weight="800" fill="url(#neon)" filter="url(#glow)">VeeeTech</text>
+<text x="500.0" y="180" text-anchor="middle" font-size="13" fill="#8b949e" letter-spacing="6">ENGINEERING · THE · FUTURE</text>
+<clipPath id="t0"><rect x="342.0" y="200" height="40" width="0"><animate attributeName="width" values="0;316.0;316.0;0;0" keyTimes="0;0.1;0.225;0.25;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
+<text x="347.0" y="226" font-size="17" fill="#00f5d4" clip-path="url(#t0)" xml:space="preserve">> initializing neural_core ...</text>
+<clipPath id="t1"><rect x="306.3" y="200" height="40" width="0"><animate attributeName="width" values="0;0;387.4;387.4;0;0" keyTimes="0;0.25;0.35;0.475;0.5;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
+<text x="311.3" y="226" font-size="17" fill="#00f5d4" clip-path="url(#t1)" xml:space="preserve">> Software Engineer | Systems Builder</text>
+<clipPath id="t2"><rect x="270.6" y="200" height="40" width="0"><animate attributeName="width" values="0;0;458.79999999999995;458.79999999999995;0;0" keyTimes="0;0.5;0.6;0.725;0.75;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
+<text x="275.6" y="226" font-size="17" fill="#00f5d4" clip-path="url(#t2)" xml:space="preserve">> compilers • lexers • high-performance code</text>
+<clipPath id="t3"><rect x="357.3" y="200" height="40" width="0"><animate attributeName="width" values="0;0;285.4;285.4;0" keyTimes="0;0.75;0.85;0.975;1.0" dur="16s" repeatCount="indefinite"/></rect></clipPath>
+<text x="362.3" y="226" font-size="17" fill="#00f5d4" clip-path="url(#t3)" xml:space="preserve">> status: always shipping 🚀</text>
+<rect x="0" y="0" width="1000" height="3" fill="#00f5d4" opacity=".12"><animate attributeName="y" values="0;300;0" dur="6s" repeatCount="indefinite"/></rect>
+<rect width="1000" height="300" fill="url(#vig)"/>
+<text x="22" y="284" font-size="10.5" fill="#8b949e">SYS.ONLINE <tspan fill="#00f5d4">●<animate attributeName="opacity" values="1;.2;1" dur="1.2s" repeatCount="indefinite"/></tspan></text>
+<text x="978" y="284" text-anchor="end" font-size="10.5" fill="#8b949e">v3.0 // github.com/VeeeTech</text>
+</g>
+<rect x=".75" y=".75" width="998.5" height="298.5" rx="14" fill="none" stroke="url(#neon)" stroke-width="1.5"/></svg>
