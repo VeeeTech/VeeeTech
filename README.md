@@ -96,11 +96,7 @@ flowchart LR
 ## `❯ ./snake --eat-contributions`
 
 <div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VeeeTech/VeeeTech/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VeeeTech/VeeeTech/output/github-snake.svg"/>
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/VeeeTech/VeeeTech/output/github-snake-dark.svg"/>
-</picture>
+<img src="https://raw.githubusercontent.com/VeeeTech/VeeeTech/output/github-snake-dark.svg" width="100%" alt="contribution snake"/>
 </div>
 
 ## `❯ ssh connect@veeetech`
@@ -108,10 +104,10 @@ flowchart LR
 <div align="center">
 
 <!-- 🔧 Replace the # links with your own profiles -->
-<a href="#"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00f5d4"/></a>
-<a href="#"><img src="https://img.shields.io/badge/X-0d1117?style=for-the-badge&logo=x&logoColor=00f5d4"/></a>
-<a href="#"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=00f5d4"/></a>
-<a href="#"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=00f5d4"/></a>
+<a href="#"><img src="assets/btn-linkedin.svg" height="40" alt="LinkedIn"/></a>
+<a href="#"><img src="assets/btn-x.svg" height="40" alt="X"/></a>
+<a href="#"><img src="assets/btn-portfolio.svg" height="40" alt="Portfolio"/></a>
+<a href="#"><img src="assets/btn-email.svg" height="40" alt="Email"/></a>
 
 <br/><br/>
 
