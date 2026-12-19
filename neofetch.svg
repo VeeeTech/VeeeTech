@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace">
+<defs>
+  <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#00f5d4"/><stop offset=".55" stop-color="#9b5de5"/><stop offset="1" stop-color="#f15bb5"/>
+  </linearGradient>
+  <linearGradient id="vbar" x1="0" y1="1" x2="0" y2="0">
+    <stop offset="0" stop-color="#9b5de5"/><stop offset="1" stop-color="#00f5d4"/>
+  </linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M24 0H0V24" fill="none" stroke="#00f5d4" stroke-opacity=".05"/>
+  </pattern>
+  <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+    <feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+
+<rect x="1" y="1" width="898" height="398" rx="12" fill="#0d1117"/>
+<rect x="1" y="1" width="898" height="398" rx="12" fill="url(#grid)"/>
+<rect x="1" y="1" width="898" height="398" rx="12" fill="none" stroke="url(#neon)" stroke-width="1.5"
+      stroke-dasharray="80 18" opacity=".9">
+  <animate attributeName="stroke-dashoffset" from="0" to="-196" dur="6s" repeatCount="indefinite"/>
+</rect>
+<rect x="1" y="1" width="898" height="34" rx="12" fill="#0b1020"/>
+<rect x="1" y="24" width="898" height="11" fill="#0b1020"/>
+<line x1="1" y1="35" x2="899" y2="35" stroke="#00f5d4" stroke-opacity=".25"/>
+<circle cx="22" cy="18" r="5.5" fill="#ff5f56"/><circle cx="40" cy="18" r="5.5" fill="#ffbd2e"/><circle cx="58" cy="18" r="5.5" fill="#27c93f"/>
+<text x="450.0" y="22" text-anchor="middle" font-size="12" fill="#8b949e">veeetech@github: ~/neofetch</text>
+<rect x="1" y="36" width="898" height="2" fill="#00f5d4" opacity=".07">
+  <animate attributeName="y" values="36;396;36" dur="7s" repeatCount="indefinite"/>
+</rect>
+<text x="28" y="66" font-size="14" fill="#00f5d4">❯ <tspan fill="#c9d1d9">neofetch --user VeeeTech</tspan><tspan fill="#00f5d4">▌<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></tspan></text>
+<g font-size="15" fill="url(#neon)" filter="url(#glow)" font-weight="700">
+<text x="34" y="112" xml:space="preserve" opacity="0"> __      __ _______ <animate attributeName="opacity" from="0" to="1" begin="0.10s" dur=".25s" fill="freeze"/></text>
+<text x="34" y="132" xml:space="preserve" opacity="0"> \ \    / /|__   __|<animate attributeName="opacity" from="0" to="1" begin="0.16s" dur=".25s" fill="freeze"/></text>
+<text x="34" y="152" xml:space="preserve" opacity="0">  \ \  / /    | |   <animate attributeName="opacity" from="0" to="1" begin="0.22s" dur=".25s" fill="freeze"/></text>
+<text x="34" y="172" xml:space="preserve" opacity="0">   \ \/ /     | |   <animate attributeName="opacity" from="0" to="1" begin="0.28s" dur=".25s" fill="freeze"/></text>
+<text x="34" y="192" xml:space="preserve" opacity="0">    \  /      | |   <animate attributeName="opacity" from="0" to="1" begin="0.34s" dur=".25s" fill="freeze"/></text>
+<text x="34" y="212" xml:space="preserve" opacity="0">     \/       |_|   <animate attributeName="opacity" from="0" to="1" begin="0.40s" dur=".25s" fill="freeze"/></text>
+</g>
+<text x="34" y="252" font-size="11" fill="#8b949e" opacity="0">// engineering the future<animate attributeName="opacity" from="0" to="1" begin="0.46s" dur=".25s" fill="freeze"/></text>
+<rect x="34" y="268" width="20" height="12" rx="2" fill="#00f5d4" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.50s" dur=".25s" fill="freeze"/></rect>
+<rect x="58" y="268" width="20" height="12" rx="2" fill="#9b5de5" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.55s" dur=".25s" fill="freeze"/></rect>
+<rect x="82" y="268" width="20" height="12" rx="2" fill="#f15bb5" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.60s" dur=".25s" fill="freeze"/></rect>
+<rect x="106" y="268" width="20" height="12" rx="2" fill="#fee440" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.65s" dur=".25s" fill="freeze"/></rect>
+<rect x="130" y="268" width="20" height="12" rx="2" fill="#00bbf9" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.70s" dur=".25s" fill="freeze"/></rect>
+<rect x="154" y="268" width="20" height="12" rx="2" fill="#27c93f" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.75s" dur=".25s" fill="freeze"/></rect>
+<rect x="178" y="268" width="20" height="12" rx="2" fill="#ff5f56" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.80s" dur=".25s" fill="freeze"/></rect>
+<rect x="202" y="268" width="20" height="12" rx="2" fill="#c9d1d9" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.85s" dur=".25s" fill="freeze"/></rect>
+<text x="290" y="100" font-size="16" font-weight="700" fill="#00f5d4" opacity="0">veeetech<tspan fill="#8b949e">@</tspan>github<animate attributeName="opacity" from="0" to="1" begin="0.30s" dur=".25s" fill="freeze"/></text>
+<line x1="290" y1="110" x2="540" y2="110" stroke="#00f5d4" stroke-opacity=".4" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.30s" dur=".25s" fill="freeze"/></line>
+<text x="290" y="134" font-size="13.5" opacity="0"><tspan fill="#00f5d4" font-weight="700">OS</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#c9d1d9">GitHub // Linux x86_64</tspan><animate attributeName="opacity" from="0" to="1" begin="0.39s" dur=".25s" fill="freeze"/></text>
+<text x="290" y="155" font-size="13.5" opacity="0"><tspan fill="#00f5d4" font-weight="700">Host</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#c9d1d9">github.com/VeeeTech</tspan><animate attributeName="opacity" from="0" to="1" begin="0.48s" dur=".25s" fill="freeze"/></text>
+<text x="290" y="176" font-size="13.5" opacity="0"><tspan fill="#00f5d4" font-weight="700">Uptime</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#c9d1d9">0y 8m 8d</tspan><animate attributeName="opacity" from="0" to="1" begin="0.57s" dur=".25s" fill="freeze"/></text>
+<text x="290" y="197" font-size="13.5" opacity="0"><tspan fill="#00f5d4" font-weight="700">Shell</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#c9d1d9">zsh + vim + coffee</tspan><animate attributeName="opacity" from="0" to="1" begin="0.66s" dur=".25s" fill="freeze"/></text>
+<text x="290" y="218" font-size="13.5" opacity="0"><tspan fill="#00f5d4" font-weight="700">Repos</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#c9d1d9">3 public  |  Stars 0  |  Forks 0</tspan><animate attributeName="opacity" from="0" to="1" begin="0.75s" dur=".25s" fill="freeze"/></text>
+<text x="290" y="239" font-size="13.5" opacity="0"><tspan fill="#00f5d4" font-weight="700">Commits</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#c9d1d9">5 (last 12 months)</tspan><animate attributeName="opacity" from="0" to="1" begin="0.84s" dur=".25s" fill="freeze"/></text>
+<text x="290" y="260" font-size="13.5" opacity="0"><tspan fill="#00f5d4" font-weight="700">PRs / Issues</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#c9d1d9">0 PRs  |  0 issues  |  0 reviews</tspan><animate attributeName="opacity" from="0" to="1" begin="0.93s" dur=".25s" fill="freeze"/></text>
+<text x="290" y="281" font-size="13.5" opacity="0"><tspan fill="#00f5d4" font-weight="700">Contributions</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#c9d1d9">9 this year</tspan><animate attributeName="opacity" from="0" to="1" begin="1.02s" dur=".25s" fill="freeze"/></text>
+<text x="290" y="302" font-size="13.5" opacity="0"><tspan fill="#00f5d4" font-weight="700">Streak</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#c9d1d9">0 days current  |  1 days best</tspan><animate attributeName="opacity" from="0" to="1" begin="1.11s" dur=".25s" fill="freeze"/></text>
+<text x="290" y="323" font-size="13.5" opacity="0"><tspan fill="#00f5d4" font-weight="700">Network</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#c9d1d9">1 followers  |  1 following</tspan><animate attributeName="opacity" from="0" to="1" begin="1.20s" dur=".25s" fill="freeze"/></text>
+<text x="28" y="338" font-size="12" fill="#8b949e" opacity="0">LANGUAGES // by bytes across public repos<animate attributeName="opacity" from="0" to="1" begin="1.38s" dur=".25s" fill="freeze"/></text>
+<clipPath id="lc"><rect x="28" y="352" width="844" height="9" rx="4.5"/></clipPath><g clip-path="url(#lc)"><rect x="28" y="352" width="844" height="9" fill="#161b22"/>
+<rect x="28.0" y="352" width="0" height="9" fill="#e34c26"><animate attributeName="width" from="0" to="482.3" begin="1.4s" dur=".8s" fill="freeze"/></rect>
+<rect x="510.3" y="352" width="0" height="9" fill="#f34b7d"><animate attributeName="width" from="0" to="312.6" begin="1.4s" dur=".8s" fill="freeze"/></rect>
+<rect x="822.9" y="352" width="0" height="9" fill="#555555"><animate attributeName="width" from="0" to="30.1" begin="1.4s" dur=".8s" fill="freeze"/></rect>
+<rect x="853.0" y="352" width="0" height="9" fill="#3572A5"><animate attributeName="width" from="0" to="19.0" begin="1.4s" dur=".8s" fill="freeze"/></rect>
+</g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.80s" dur=".25s" fill="freeze"/><circle cx="33" cy="378" r="4.5" fill="#e34c26"/><text x="42" y="382" font-size="11.5" fill="#c9d1d9">HTML 57.1%</text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.90s" dur=".25s" fill="freeze"/><circle cx="127.0" cy="378" r="4.5" fill="#f34b7d"/><text x="136.0" y="382" font-size="11.5" fill="#c9d1d9">C++ 37.0%</text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.00s" dur=".25s" fill="freeze"/><circle cx="213.8" cy="378" r="4.5" fill="#555555"/><text x="222.8" y="382" font-size="11.5" fill="#c9d1d9">C 3.6%</text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.10s" dur=".25s" fill="freeze"/><circle cx="279.0" cy="378" r="4.5" fill="#3572A5"/><text x="288.0" y="382" font-size="11.5" fill="#c9d1d9">Python 2.2%</text></g>
+</svg>
